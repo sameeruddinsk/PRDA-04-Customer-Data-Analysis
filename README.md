@@ -36,7 +36,8 @@ The objective is to understand customer demographics, purchasing patterns, produ
 - Project Presentation
 
 ## Over-View Of DashBoard
-Screenshot 2026-12-06 162351.png
+<img width="1496" height="838" alt="Screenshot 2026-12-06 162351" src="https://github.com/user-attachments/assets/623c0f2d-ba40-4cdd-9c15-ebe15bd8e5da" />
+
 
 ## Objective
 To transform raw shopping data into meaningful business insights and support better business decisions.
